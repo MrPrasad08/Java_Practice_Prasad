@@ -1,0 +1,24 @@
+package com.languageFundamentalsLoops;
+
+import java.util.Scanner;
+
+public class NthFactorial {
+
+	static long factorial(int n) {
+		long result = 1;
+		for (int i = 1; i <= n; i++) {
+			result = result * i;
+		}
+		return result;
+	}
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the number to find factorila : ");
+		int n = sc.nextInt();
+		long result = factorial(n);
+
+		System.out.println("Factorial of " + n + " is : " + result);
+		sc.close();
+	}
+}
